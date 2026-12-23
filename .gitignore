@@ -1,25 +1,30 @@
+# macOS
+.DS_Store
 
-# Python cache
+# Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # Virtual environments
-venv/
 .venv/
+venv/
 env/
 
-# Environment variables and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
-# Raw market data
+# Market data
 data/raw/
+data/processed/
+data/udiff/
 
-# Downloaded archives
+# Archives
 *.zip
 
 # Logs
@@ -30,9 +35,6 @@ logs/
 *.db
 *.sqlite
 *.sqlite3
-
-# Mac system files
-.DS_Store
 
 # IDE settings
 .vscode/
