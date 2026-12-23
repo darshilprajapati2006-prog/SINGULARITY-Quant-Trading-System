@@ -6,10 +6,40 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Virtual environment
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Market data
 data/raw/
 data/processed/
 data/udiff/
+
+# Archives
+*.zip
+
+# Logs
+*.log
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build files
+build/
+dist/

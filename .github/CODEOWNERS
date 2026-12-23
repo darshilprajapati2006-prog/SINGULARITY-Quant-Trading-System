@@ -1,0 +1,25 @@
+
+# SINGULARITY - Code Ownership
+
+# Data Pipeline
+/data/                         @Bharat-Lal011
+
+# Research & Alpha
+/research/                     @darshilprajapati2006-prog
+
+# Backtesting Engine
+/backtester/                   @darshilprajapati2006-prog
+
+# Exchange Simulator
+/exchange/                     @devam21-c
+
+# Trading Bots
+/bots/                         @darshilprajapati2006-prog
+
+# Project Documentation
+/TEAM.md                       @darshilprajapati2006-prog @Bharat-Lal011 @devam21-c
+/VALIDATION.md                 @darshilprajapati2006-prog @Bharat-Lal011 @devam21-c
+/README.md                     @darshilprajapati2006-prog @Bharat-Lal011 @devam21-c
+
+# GitHub Configuration
+/.github/                      @darshilprajapati2006-prog @Bharat-Lal011 @devam21-c
