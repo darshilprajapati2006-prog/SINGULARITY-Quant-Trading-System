@@ -1,0 +1,11 @@
+event,input,fill_or_action,bids_after,asks_after,total_shares_traded_so_far
+1,A,L,S,102,4,REST,,0,,A:S@102x4,First sell order rests
+2,B,L,S,101,3,REST,,0,,B:S@101x3|A:S@102x4,Better ask price
+3,C,L,S,101,5,REST,,0,,B:S@101x3|C:S@101x5|A:S@102x4,Same price as B so FIFO
+4,D,L,B,99,6,REST,,0,D:B@99x6,B:S@101x3|C:S@101x5|A:S@102x4,No crossing because best ask is 101
+5,E,L,B,102,6,FILL,E-B@101x3|E-C@101x3,0,D:B@99x6,C:S@101x2|A:S@102x4,Total 6 shares filled
+6,C,X,,,,CANCEL,CANCEL-Cx2,0,D:B@99x6,A:S@102x4,Cancel remaining 2 shares of C
+7,F,M,B,0,6,FILL+EXPIRE,F-A@102x4|EXPIRE-Fx2,0,D:B@99x6,,Market order remainder expires
+8,G,L,B,99,2,REST,,0,D:B@99x6|G:B@99x2,,Same price bid joins FIFO queue
+9,H,L,S,98,7,FILL,H-D@99x6|H-G@99x1,0,G:B@99x1,,D filled and G partially filled
+10,D,X,,,,REJECT,REJECT-D,0,G:B@99x1,,D was already fully filled
