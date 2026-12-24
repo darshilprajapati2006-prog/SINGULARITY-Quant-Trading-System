@@ -1,7 +1,7 @@
 # Validation Report — Lab 1 Own Data
 
 **Owner:** Darshil Prajapati  
-**Validator:** Darshil Prajapati  
+**Validator:** Bharat Lal Pal  
 **Stock:** RELIANCE  
 **Dataset:** Five consecutive trading sessions (16–22 December 2026)  
 **Starting Capital:** ₹10,000  
