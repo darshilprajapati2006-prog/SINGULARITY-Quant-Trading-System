@@ -1,4 +1,3 @@
-cat > own_test/README.md <<'EOF'
 # NSE 50-Stock Quantitative Trading Experiment
 
 **Project:** SINGULARITY – Quant Trading System  
